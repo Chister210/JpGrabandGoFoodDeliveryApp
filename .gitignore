@@ -13,3 +13,11 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Firebase service account credentials (sensitive)
+*-firebase-adminsdk-*.json
+*.json
+!google-services.json
+!firebase.json
+!firestore.indexes.json
+!package.json
