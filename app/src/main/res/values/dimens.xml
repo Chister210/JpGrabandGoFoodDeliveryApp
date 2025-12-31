@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing dimensions -->
+    <dimen name="spacing_tiny">4dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_xlarge">32dp</dimen>
+    <dimen name="spacing_xxlarge">48dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="text_size_small">12sp</dimen>
+    <dimen name="text_size_medium">14sp</dimen>
+    <dimen name="text_size_large">16sp</dimen>
+    <dimen name="text_size_xlarge">18sp</dimen>
+    <dimen name="text_size_xxlarge">20sp</dimen>
+    <dimen name="text_size_huge">24sp</dimen>
+    <dimen name="text_size_massive">28sp</dimen>
+
+    <!-- Card dimensions -->
+    <dimen name="card_corner_radius_small">8dp</dimen>
+    <dimen name="card_corner_radius_medium">12dp</dimen>
+    <dimen name="card_corner_radius_large">16dp</dimen>
+    <dimen name="card_corner_radius_xlarge">20dp</dimen>
+
+    <dimen name="card_elevation_small">2dp</dimen>
+    <dimen name="card_elevation_medium">4dp</dimen>
+    <dimen name="card_elevation_large">8dp</dimen>
+
+    <!-- Button dimensions -->
+    <dimen name="button_height_small">36dp</dimen>
+    <dimen name="button_height_medium">48dp</dimen>
+    <dimen name="button_height_large">56dp</dimen>
+    <dimen name="button_height_xlarge">64dp</dimen>
+
+    <!-- Image dimensions -->
+    <dimen name="image_size_tiny">16dp</dimen>
+    <dimen name="image_size_small">24dp</dimen>
+    <dimen name="image_size_medium">32dp</dimen>
+    <dimen name="image_size_large">48dp</dimen>
+    <dimen name="image_size_xlarge">64dp</dimen>
+    <dimen name="image_size_huge">80dp</dimen>
+
+    <!-- Touch target minimum size -->
+    <dimen name="touch_target_min">48dp</dimen>
+
+    <!-- Screen margins -->
+    <dimen name="screen_margin_small">8dp</dimen>
+    <dimen name="screen_margin_medium">16dp</dimen>
+    <dimen name="screen_margin_large">24dp</dimen>
+
+    <!-- Animation sizes -->
+    <dimen name="animation_size_small">60dp</dimen>
+    <dimen name="animation_size_medium">80dp</dimen>
+    <dimen name="animation_size_large">120dp</dimen>
+    <dimen name="animation_size_xlarge">160dp</dimen>
+
+</resources>

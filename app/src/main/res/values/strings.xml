@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">JP Grab &amp; Go</string>
+    <string name="default_web_client_id">your_web_client_id_here</string>
+    <string-array name="user_types">
+        <item>Student</item>
+        <item>Store</item>
+    </string-array>
+</resources>

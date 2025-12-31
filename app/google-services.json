@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "182447330906",
+    "project_id": "jpgrabandgofooddeliveryapp",
+    "storage_bucket": "jpgrabandgofooddeliveryapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:182447330906:android:af1e3f660f599cd9f02a63",
+        "android_client_info": {
+          "package_name": "com.example.jpgrabandgofooddeliveryapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "182447330906-cal6701qpp71ns2h4992nmu3jhmf3sb6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.jpgrabandgofooddeliveryapp",
+            "certificate_hash": "07ff8d5f70949eb27c245722e7c6f155f3df6d72"
+          }
+        },
+        {
+          "client_id": "182447330906-836b4ktqfv54sucjvua73bmi3v7ft40h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAs3tjMpDQkadY21bs3XEG2Jd6GNsvmo7Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "182447330906-836b4ktqfv54sucjvua73bmi3v7ft40h.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

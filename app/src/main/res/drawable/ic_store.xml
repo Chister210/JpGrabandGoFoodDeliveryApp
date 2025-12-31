@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Store building -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M12,2L2,7V22H22V7L12,2M12,4.5L19,8.5V20H5V8.5L12,4.5Z" />
+    <!-- Store sign -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M8,10H16V12H8V10Z" />
+    <!-- Door -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M10,14H14V20H10V14Z" />
+    <!-- Windows -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M6,12H8V14H6V12M16,12H18V14H16V12Z" />
+</vector>

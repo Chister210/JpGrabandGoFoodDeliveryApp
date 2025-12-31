@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Network Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    
+    <!-- Camera Permission -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.autofocus" android:required="false" />
+    
+    <!-- Storage Permissions (for older Android versions) -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" 
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" 
+        android:maxSdkVersion="29"
+        tools:ignore="ScopedStorage" />
+    
+    <!-- Media Permissions (Android 13+) -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    
+    <!-- Notification Permission (Android 13+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    
+    <!-- Firebase Cloud Messaging -->
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE" />
+    <permission android:name="com.example.jpgrabandgofooddeliveryapp.permission.C2D_MESSAGE" android:protectionLevel="signature" />
+    <uses-permission android:name="com.example.jpgrabandgofooddeliveryapp.permission.C2D_MESSAGE" />
+
+    <application
+        android:name=".common.JpGrabAndGoApp"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.JpGrabandGoFoodDeliveryApp">
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PermissionActivity"
+            android:exported="false" />
+        <activity
+            android:name=".auth.student.StudentLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".auth.student.StudentRegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".auth.cafeteria.CafeteriaLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".auth.cafeteria.CafeteriaRegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.StudentOnboardingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.StudentMainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.StoreListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.MenuListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.CategoryMenuActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.CartActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.OrderTrackingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.MyOrdersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.EditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.HelpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.FavoriteStoresActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.SchoolMapActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.StoreInfoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.student.NotificationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.cafeteria.StoreOnboardingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.cafeteria.CafeteriaMainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.cafeteria.MenuManagementActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.cafeteria.AddEditMenuItemActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.cafeteria.OrderManagementActivity"
+            android:theme="@style/Theme.JpGrabandGoFoodDeliveryApp"
+            android:exported="false" />
+        <activity
+            android:name=".ui.cafeteria.StoreOrderTrackingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.cafeteria.EditStoreProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.cafeteria.StoreSettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.cafeteria.StoreHelpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.cafeteria.StoreNotificationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.cafeteria.AnalyticsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.NotificationPopupActivity"
+            android:exported="false"
+            android:theme="@style/Theme.Transparent"
+            android:excludeFromRecents="true" />
+
+        <service
+            android:name=".services.MyFirebaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+    </application>
+
+</manifest>
